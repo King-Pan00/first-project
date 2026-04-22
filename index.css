@@ -1,0 +1,485 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(220, 235, 241);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    min-height: 100vh;
+}
+
+/* first section */
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 35px;
+}
+
+.name-container {
+    margin-left: 100px;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    background-color: black;
+    color: white;
+    padding: 3px 15px;
+    border-radius: 14px;
+}
+
+.some {
+    font-weight: bold;
+    font-size: 17px;
+    color: cadetblue;
+}
+
+.logo-container {
+  background-color: white;
+  margin-right: 80px;
+  padding: 8px 3px;
+  border-radius: 50px;
+}
+
+.fa-solid {
+    background-color: skyblue;
+    color: black;
+    padding: 15px 15px;
+    border-radius: 100px;
+    margin-right: 10px;
+    box-shadow: 0 24px 60px rgba(23, 26, 47, 0.08);
+    transition: all 0.7s;
+}
+
+.fa-solid:hover {
+    background-color: blue;
+    color: white;
+}
+
+/* second section */
+.content-container {
+    padding-top: 90px;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 1200px;
+   
+}
+
+.first-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 100px;
+    
+}
+
+.custom {
+    background-color: white;
+    width: 230px;
+    height: 130px;
+    border-radius: 20px;
+    margin: 10px 9px;
+}
+
+.layout, .designed {
+    padding-top: 20px;
+    margin-left: 20px;
+}
+
+.first-content {
+    width: 100%;
+    margin-left: 90px;
+}
+
+.web-desin {
+    color: blue;
+    padding-top: 40px;
+    padding-bottom: 20px;
+}
+
+h1 {
+    font-size: 4rem;
+    line-height: 0.9;
+}
+
+.content {
+    padding-top: 40px;
+    padding-bottom: 20px;
+    line-height: 1.8;
+}
+
+.btn-container {
+    background-color: rgb(56, 109, 224);
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    font-weight: 900;
+    border-radius: 50px;
+    margin: 10px;
+    transition: all 0.6s;
+    cursor: pointer;
+}
+
+.btn-container:hover {
+    transform: translateY(-4px);
+    box-shadow: 0px 0px 2px 2px black;
+}
+
+.hello-world {
+    background-color: white;
+    color: black;
+}
+
+.second-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 90%;
+    flex-wrap: wrap;
+    margin-right: 50px;
+    height: 200px;
+   
+}
+
+
+.content-second {
+    animation: example 2s infinite alternate;
+}
+
+@keyframes example {
+    from { transform: translateY(-100px); }
+    to   { transform: translateY(0px); } 
+}
+.content-first {
+    animation: example2 2s infinite alternate;
+}
+
+@keyframes example2 {
+    from { transform: translateY(100px); }
+    to   { transform: translateY(-100px); } 
+}
+.content-second:hover {
+    animation-play-state: paused;
+}
+.content-first:hover {
+    animation-play-state: paused;
+}
+
+
+/*third sectiion*/
+
+
+
+.project {
+   margin-left: 90px;
+}
+.select {
+     color: blue;
+     font-size: 20px;
+}
+
+.featured {
+    font-size: 60px;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin-right: 70px;
+    
+    
+
+}
+
+.card {
+
+    width: 350px;
+    margin-top: 30px;
+    background-color: white;
+    border-radius: 10px;
+    text-align: center;
+    height: 400px;
+    border-radius: 25px;
+}
+.top {
+    background-color: rgb(117, 117, 244);
+    height: 180px;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+    animation: example3 2s infinite alternate;
+}   
+
+.brown {
+    background-color: rgb(198, 121, 175);
+    animation: example4 2s infinite alternate;
+}
+.pink {
+    background-color: rgb(180, 67, 86);
+    background-image: linear-gradient();
+    animation: example5 2s infinite alternate;
+}
+.friends {
+  text-align: left;
+  font-size: 28px;
+  padding-top: 130px;
+  font-weight: 800;
+  color: white;
+  padding-left: 20px;
+}
+.family {
+    padding-top: 30px;
+    text-align: left;
+    padding-left: 20px;
+    line-height: 1.8;
+
+}
+.directory {
+    display: flex;
+    margin-top: 10px;
+    margin-left: 20px;
+    gap: 15px;
+}
+.second-dir {
+    background-color: cyan;
+    padding: 10px 15px;
+    border-radius: 50px;
+    color: blue;
+}
+.go {
+    text-align: left;
+    margin-left: 20px;
+    font-size: 18px;
+    padding-top: 20px;
+    font-weight: 800;
+}
+
+
+.trusted {
+    margin-top: 110px;
+    text-align: center;
+    color: rgb(135, 73, 83);
+    font-size: 18px;
+}
+
+@keyframes example3 {
+    0% {background-color: rgb(212, 212, 45);}
+    50% {background-color: rgb(223, 121, 121);}
+    100% {background-color: rgb(130, 130, 221);}
+}
+
+@keyframes example4 {
+    0% {background-color: rgb(135, 122, 93);}
+    50% {background-color: rgb(7, 15, 38);}
+    100% {background-color: rgb(92, 209, 29);}
+}
+
+@keyframes example5 {
+    0% {background-color: rgb(84, 56, 226);}
+    50% {background-color: rgb(44, 202, 47);}
+    100% {background-color: rgb(221, 221, 236);}
+}
+
+
+/*section three*/
+
+.side {
+    margin-top: 30px;
+    display: flex;
+    gap: 20px;
+    text-align: center;
+    margin-left: 80px;
+    animation: example6 2s infinite alternate;
+    
+}
+.side-btn {
+    background-color: skyblue;
+    padding: 10px 40px;
+    border-radius: 30px;
+    
+}
+@keyframes example6 {
+    0% {
+        transform: translateX(120px);
+
+    }
+    100% {
+        transform: translateX(-120px);
+    }
+}
+.side:hover {
+    animation-play-state: paused;
+}
+.client-container {
+    margin-top: 100px;
+    margin-left: 80px;
+}
+.people {
+    font-weight: 800;
+}
+
+.card-from-container {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: example7 2s infinite alternate;
+}
+
+@keyframes example7 {
+     0% {
+        transform: translateX(120px);
+
+    }
+    100% {
+        transform: translateX(-120px);
+    }
+}
+
+.card-from-container:hover {
+    animation-play-state: paused;
+}
+
+.card-from {
+    width: 350px;
+    height: 200px;
+    background-color: white;
+    margin: 20px;
+    font-size: 20px;
+    border-radius: 20px;
+    
+}
+.studio {
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.concept {
+    margin-left: 20px;
+}
+
+
+/*four section*/
+
+.development-container {
+    margin-left: 80px;
+    margin-top: 50px;
+    line-height: 1.9;
+}
+
+.work-flow-container {
+  margin-left: 80px;
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.container-webflow {
+    width: 500px;
+    height: 230px;
+    background-color: white;
+    margin: 10px;
+    border-radius: 30px;
+    line-height: 1.7;
+}
+
+.blue {
+    background-color: rgb(144, 144, 237);
+    width: 40px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    height: 40px;
+    border-radius: 10px;
+    animation: example8 4s infinite alternate;
+    
+}
+@keyframes example8 {
+    0% {transform: translateY(-7px);}
+    50% {transform: translateY(7px);}
+    100% {transform: translateY(-7px);}
+
+}
+
+
+.webflow {
+    margin-left: 20px;
+    color: rgb(207, 151, 160);
+}
+.need {
+    margin-top: 80px;
+    text-align: center;
+}
+
+.project-cost {
+    margin-left: 80px;
+  
+}
+.how {
+    margin-top: 20px;
+    text-align: left;
+    font-size: 18px;
+    color: black;
+    font-weight: 900;
+    width: 1100px;
+    height: 70px;
+    border-radius: 20px;
+    background-color: white;
+    position: relative;
+}
+.will {
+    justify-content: center;
+    align-items: center;
+    padding-top: 20px;
+    padding-left: 20px;
+}
+.special {
+    position: absolute;
+    top: 22px;
+    color: blue;
+    padding: 4px 11px;
+    background-color: rgb(182, 230, 231);
+    border-radius: 30px;
+    right: 20px;
+
+}
+.have {
+    text-align: center;
+    margin-top: 50px;
+    line-height: 1.7;
+}
+
+.question {
+    line-height: 1.9;
+    font-weight: 900;
+    color: black;
+    font-size: 19px;
+}
+.fotter-container {
+    display: flex;
+    gap: 90px;
+    justify-content: center;
+    margin-top: 70px;
+    height: 200px;
+    
+}
+div ol {
+    list-style-type: none;
+    font-size: 19px;
+    color: rgb(25, 121, 122);
+    line-height: 1.7;
+
+}
+.solomid {
+    position: relative;
+    left: -100px;
+}
+.social {
+    display: flex;
+   
+}
